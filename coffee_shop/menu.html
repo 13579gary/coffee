@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>咖啡菜單 | BUNA COFFEE</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">BUNA COFFEE</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">品牌故事</a></li>
+          <li class="nav-item"><a class="nav-link active" href="menu.html">菜單</a></li>
+          <li class="nav-item"><a class="nav-link" href="stores.html">門市據點</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TITLE -->
+  <section class="page-banner">
+    <h1>咖啡菜單</h1>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <h2>完整咖啡商品</h2>
+        <p>COFFEE MENU</p>
+      </div>
+
+      <!-- FILTER -->
+      <div class="menu-filter text-center mb-5">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="espresso">義式咖啡</button>
+        <button class="filter-btn" data-filter="pour">手沖咖啡</button>
+        <button class="filter-btn" data-filter="special">特調飲品</button>
+        <button class="filter-btn" data-filter="tea">經典茶飲</button>
+      </div>
+
+      <!-- PRODUCTS (總共 28 款嚴選飲品) -->
+      <div class="row g-4">
+
+        <!-- === 1. 義式咖啡 (espresso) === -->
+        <div class="col-lg-3 col-md-6 product-item" data-type="espresso">
+          <div class="menu-card" onclick="openProduct('經典拿鐵',150)">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600" alt="經典拿鐵">
+            <div class="menu-content">
+              <h4>經典拿鐵</h4>
+              <p>濃縮咖啡 + 完美比例熱鮮奶與細緻奶泡</p>
+              <div class="price">$150</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="espresso">
+          <div class="menu-card" onclick="openProduct('美式咖啡',120)">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=600" alt="美式咖啡">
+            <div class="menu-content">
+              <h4>美式咖啡</h4>
+              <p>精選黃金烘焙咖啡豆，醇厚回甘</p>
+              <div class="price">$120</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="espresso">
+          <div class="menu-card" onclick="openProduct('卡布奇諾',150)">
+            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?q=80&w=600" alt="卡布奇諾">
+            <div class="menu-content">
+              <h4>卡布奇諾</h4>
+              <p>濃郁肉桂香氣與厚實奶泡的完美結合</p>
+              <div class="price">$150</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="espresso">
+          <div class="menu-card" onclick="openProduct('燕麥奶拿鐵',170)">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=600" alt="燕麥奶拿鐵">
+            <div class="menu-content">
+              <h4>燕麥奶拿鐵</h4>
+              <p>改用植物燕麥奶，麥香濃郁，乳糖不耐症首選</p>
+              <div class="price">$170</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="espresso">
+          <div class="menu-card" onclick="openProduct('焦糖瑪奇朵',165)">
+            <img src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?q=80&w=600" alt="焦糖瑪奇朵">
+            <div class="menu-content">
+              <h4>焦糖瑪奇朵</h4>
+              <p>香草糖漿搭配香濃奶斑，最後淋上濃郁焦糖醬</p>
+              <div class="price">$165</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="espresso">
+          <div class="menu-card" onclick="openProduct('康寶藍咖啡',130)">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600" alt="康寶藍咖啡">
+            <div class="menu-content">
+              <h4>康寶藍咖啡</h4>
+              <p>雙份濃縮咖啡頂端覆蓋一朵冰涼的滑順鮮奶油</p>
+              <div class="price">$130</div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- === 2. 手沖咖啡 (pour) === -->
+        <div class="col-lg-3 col-md-6 product-item" data-type="pour">
+          <div class="menu-card" onclick="openProduct('衣索比亞 耶加雪菲',180)">
+            <img src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff?q=80&w=600" alt="衣索比亞">
+            <div class="menu-content">
+              <h4>衣索比亞</h4>
+              <p>淺烘焙，帶有迷人的水蜜桃與茉莉花香調</p>
+              <div class="price">$180</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="pour">
+          <div class="menu-card" onclick="openProduct('哥倫比亞 蕙蘭',190)">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?q=80&w=600" alt="哥倫比亞">
+            <div class="menu-content">
+              <h4>哥倫比亞</h4>
+              <p>中烘焙，經典堅果巧克力風味，口感滑順</p>
+              <div class="price">$190</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="pour">
+          <div class="menu-card" onclick="openProduct('巴拿馬 瑰夏(藝妓)',260)">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=600" alt="巴拿馬 瑰夏">
+            <div class="menu-content">
+              <h4>巴拿馬 瑰夏</h4>
+              <p>頂級單品，精緻佛手柑與柑橘酸甜感，層次豐富</p>
+              <div class="price">$260</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="pour">
+          <div class="menu-card" onclick="openProduct('肯亞 AA 特級',200)">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600" alt="肯亞 AA">
+            <div class="menu-content">
+              <h4>肯亞 AA</h4>
+              <p>烏梅與黑醋栗般明亮的爆發性果酸，醇厚度佳</p>
+              <div class="price">$200</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="pour">
+          <div class="menu-card" onclick="openProduct('危地馬拉 安提瓜',190)">
+            <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?q=80&w=600" alt="危地馬拉">
+            <div class="menu-content">
+              <h4>危地馬拉</h4>
+              <p>獨特煙燻巧克力微香，溫和酸度帶有絲絲花香</p>
+              <div class="price">$190</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="pour">
+          <div class="menu-card" onclick="openProduct('蘇門答臘 曼特寧',190)">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=600" alt="蘇門答臘 曼特寧">
+            <div class="menu-content">
+              <h4>蘇門答臘 曼特寧</h4>
+              <p>醇厚低酸，帶有泥土、雪松與沉穩的藥草香氣</p>
+              <div class="price">$190</div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- === 3. 特調飲品 (special) === -->
+        <div class="col-lg-3 col-md-6 product-item" data-type="special">
+          <div class="menu-card" onclick="openProduct('黑糖拿鐵',170)">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=600" alt="黑糖拿鐵">
+            <div class="menu-content">
+              <h4>黑糖拿鐵</h4>
+              <p>表面炙燒微脆黑糖，黑糖與咖啡的焦香交織</p>
+              <div class="price">$170</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="special">
+          <div class="menu-card" onclick="openProduct('焦糖冰咖啡',160)">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=600" alt="焦糖冰咖啡">
+            <div class="menu-content">
+              <h4>焦糖冰咖啡</h4>
+              <p>獨家焦糖醬搭配碎冰，夏日甜苦平衡的浪漫</p>
+              <div class="price">$160</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="special">
+          <div class="menu-card" onclick="openProduct('西西里檸檬咖啡',160)">
+            <img src="https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?q=80&w=600" alt="西西里檸檬咖啡">
+            <div class="menu-content">
+              <h4>西西里檸檬咖啡</h4>
+              <p>新鮮檸檬汁遇上義式濃縮，酸甜清爽超解膩</p>
+              <div class="price">$160</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="special">
+          <div class="menu-card" onclick="openProduct('低溫慢萃冰滴咖啡',180)">
+            <img src="https://images.unsplash.com/photo-1497515114629-f71d768fd07c?q=80&w=600" alt="冰滴咖啡">
+            <div class="menu-content">
+              <h4>冰滴咖啡</h4>
+              <p>歷經8小時低溫滴濾發酵，帶有微醺酒香（限量）</p>
+              <div class="price">$180</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="special">
+          <div class="menu-card" onclick="openProduct('愛爾蘭威士忌咖啡',220)">
+            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?q=80&w=600" alt="愛爾蘭威士忌咖啡">
+            <div class="menu-content">
+              <h4>愛爾蘭咖啡</h4>
+              <p>熱咖啡混和酒精與糖，頂層鋪上鮮奶油（含酒精）</p>
+              <div class="price">$220</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="special">
+          <div class="menu-card" onclick="openProduct('氣泡冷萃咖啡',165)">
+            <img src="https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?q=80&w=600" alt="氣泡冷萃咖啡">
+            <div class="menu-content">
+              <h4>氣泡冷萃咖啡</h4>
+              <p>極致綿密的氣泡水融合清爽冷萃，果香暢快</p>
+              <div class="price">$165</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="special">
+          <div class="menu-card" onclick="openProduct('漂浮冰咖啡',170)">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=600" alt="漂浮冰咖啡">
+            <div class="menu-content">
+              <h4>漂浮冰咖啡</h4>
+              <p>冰美式咖啡加上一大朵濃郁的香草冰淇淋</p>
+              <div class="price">$170</div>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- === 4. 經典茶飲 & 其他非咖啡 (tea) === -->
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('阿薩姆經典鮮奶茶',140)">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=600" alt="經典鮮奶茶">
+            <div class="menu-content">
+              <h4>經典鮮奶茶</h4>
+              <p>厚實阿薩姆紅茶與香醇鮮乳的黃金交織</p>
+              <div class="price">$140</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('宇治濃醇抹茶拿鐵',160)">
+            <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?q=80&w=600" alt="宇治抹茶拿鐵">
+            <div class="menu-content">
+              <h4>宇治抹茶拿鐵</h4>
+              <p>日本正宗宇治抹茶，微苦帶甘，奶香順口</p>
+              <div class="price">$160</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('經典阿華田歐蕾',130)">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=600" alt="阿華田歐蕾">
+            <div class="menu-content">
+              <h4>經典阿華田</h4>
+              <p>童年回憶的麥芽可可與溫熱鮮奶，濃郁溫馨</p>
+              <div class="price">$130</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('法式法芙娜濃可可',150)">
+            <img src="https://images.unsplash.com/photo-1544787219-7f47ccb76574?q=80&w=600" alt="法芙娜濃可可">
+            <div class="menu-content">
+              <h4>法芙娜濃可可</h4>
+              <p>使用頂級法國法芙娜純可可豆，大人系的奢華苦甜</p>
+              <div class="price">$150</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('伯爵燕麥鮮奶茶',150)">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?q=80&w=600" alt="伯爵燕麥鮮奶茶">
+            <div class="menu-content">
+              <h4>伯爵燕麥奶茶</h4>
+              <p>帶有佛手柑香氣的伯爵茶加上濃郁燕麥植物奶</p>
+              <div class="price">$150</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('小山園焙茶拿鐵',160)">
+            <img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?q=80&w=600" alt="焙茶拿鐵">
+            <div class="menu-content">
+              <h4>小山園焙茶拿鐵</h4>
+              <p>獨特烘焙茶香，韻味沉穩不甜膩</p>
+              <div class="price">$160</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('綜合野莓氣泡飲',140)">
+            <img src="https://images.unsplash.com/photo-1513530534585-c7b1394c6d51?q=80&w=600" alt="綜合野莓氣泡飲">
+            <div class="menu-content">
+              <h4>綜合野莓氣泡飲</h4>
+              <p>酸甜莓果醬搭配細緻氣泡，清爽無負擔</p>
+              <div class="price">$140</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('盛夏芒果蜜桃歐蕾',150)">
+            <img src="https://images.unsplash.com/photo-1546173152-3160becbd382?q=80&w=600" alt="芒果蜜桃歐蕾">
+            <div class="menu-content">
+              <h4>芒果蜜桃歐蕾</h4>
+              <p>香甜芒果與蜜桃果泥混和冰醇鮮奶（季節限定）</p>
+              <div class="price">$150</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 product-item" data-type="tea">
+          <div class="menu-card" onclick="openProduct('有機舒眠洋甘菊茶(熱/壺)',160)">
+            <img src="https://images.unsplash.com/photo-1597481499750-3e6b22637e12?q=80&w=600" alt="洋甘菊茶">
+            <div class="menu-content">
+              <h4>舒眠洋甘菊茶</h4>
+              <p>草本療癒香氣，無咖啡因，放鬆身心最佳選擇</p>
+              <div class="price">$160</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODAL -->
+  <div class="modal fade" id="productModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content bg-dark text-white">
+        <div class="modal-header">
+          <h5 class="modal-title">商品詳情</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <h4 id="modalName"></h4>
+          <h3 id="modalPrice" class="text-warning"></h3>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-warning w-100">加入購物車</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // ===== FILTER =====
+    const buttons = document.querySelectorAll(".filter-btn");
+    const items = document.querySelectorAll(".product-item");
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const filter = btn.dataset.filter;
+
+        items.forEach(item => {
+          const match = (filter === "all" || item.dataset.type === filter);
+          if (match) {
+            item.classList.remove("hide");
+          } else {
+            item.classList.add("hide");
+          }
+        });
+      });
+    });
+
+    // ===== MODAL =====
+    function openProduct(name, price) {
+      document.getElementById("modalName").innerText = name;
+      document.getElementById("modalPrice").innerText = "$" + price;
+
+      const modal = new bootstrap.Modal(document.getElementById("productModal"));
+      modal.show();
+    }
+  </script>
+
+</body>
+
+</html>

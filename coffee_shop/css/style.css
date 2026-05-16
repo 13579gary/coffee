@@ -1,0 +1,727 @@
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Noto Sans TC',sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background:rgba(0,0,0,.6);
+    backdrop-filter:blur(10px);
+    padding:20px 0;
+    transition:.4s;
+}
+
+.navbar-brand{
+    color:white !important;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#c8a27a !important;
+}
+
+.nav-link.active{
+    color:#c8a27a !important;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    height:100vh;
+    position:relative;
+    overflow:hidden;
+}
+
+.hero video{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    filter:brightness(.4);
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+
+.hero-content h1{
+    font-size:80px;
+    font-weight:bold;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#c8a27a;
+    padding:14px 40px;
+    border-radius:50px;
+    color:white;
+    text-decoration:none;
+}
+
+/* =========================
+   SECTION
+========================= */
+
+section{
+    padding:120px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about-img{
+    overflow:hidden;
+    border-radius:30px;
+}
+
+.about-img img{
+    width:100%;
+}
+
+/* =========================
+   PAGE BANNER
+========================= */
+
+.page-banner{
+    height:50vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#111;
+}
+
+.page-banner h1{
+    font-size:60px;
+}
+
+/* =========================
+   MENU CARD
+========================= */
+
+.menu-card{
+    background:#171717;
+    border-radius:25px;
+    overflow:hidden;
+    cursor:pointer;
+    transition:0.4s ease;
+    will-change:transform;
+}
+
+.menu-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    transition:0.4s;
+}
+
+/* hover */
+.menu-card:hover{
+    transform:translateY(-12px) scale(1.03);
+    box-shadow:0 25px 70px rgba(0,0,0,0.6);
+}
+
+.menu-card:hover img{
+    transform:scale(1.06);
+}
+
+/* content */
+.menu-content{
+    padding:25px;
+}
+
+.price{
+    color:#c8a27a;
+    font-size:24px;
+}
+
+/* =========================
+   STORE
+========================= */
+
+.store-box{
+    background:#171717;
+    padding:40px;
+    border-radius:25px;
+}
+
+/* =========================
+   NEWS
+========================= */
+
+.news-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:25px;
+}
+
+.news-card img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+.news-overlay{
+    position:absolute;
+    inset:0;
+    background:linear-gradient(to top,rgba(0,0,0,.8),transparent);
+    display:flex;
+    align-items:end;
+    padding:30px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    padding:40px 0;
+    background:black;
+}
+
+.copy{
+    text-align:center;
+    color:#777;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:42px;
+}
+
+.page-banner h1{
+    font-size:40px;
+}
+
+}
+
+/* =========================
+   BACK HOME (舊頁面用)
+========================= */
+
+.back-home{
+    position:fixed;
+    top:30px;
+    right:30px;
+    z-index:9999;
+
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    background:rgba(0,0,0,.65);
+    backdrop-filter:blur(12px);
+
+    color:white;
+    text-decoration:none;
+
+    padding:12px 22px;
+    border-radius:50px;
+
+    transition:0.4s;
+    border:1px solid rgba(255,255,255,.1);
+}
+
+.back-home:hover{
+    background:#c8a27a;
+    transform:translateY(-3px) scale(1.05);
+}
+
+/* =========================
+   MENU FILTER（升級）
+========================= */
+
+.menu-filter{
+    margin-bottom:40px;
+    position:sticky;
+    top:80px;
+    z-index:100;
+    background:rgba(15,15,15,0.6);
+    backdrop-filter:blur(10px);
+    padding:10px;
+    border-radius:20px;
+}
+
+.filter-btn{
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(255,255,255,0.1);
+    color:white;
+    padding:10px 20px;
+    border-radius:30px;
+    margin:5px;
+    transition:0.3s;
+}
+
+.filter-btn:hover{
+    background:#c8a27a;
+    transform:translateY(-3px);
+}
+
+.filter-btn.active{
+    background:#c8a27a;
+}
+
+/* =========================
+   PRODUCT GRID（安全版，不影響其他頁）
+========================= */
+
+.menu-row{
+    display:flex;
+    flex-wrap:wrap;
+}
+
+/* 商品卡片排版 */
+.product-item{
+    flex:0 0 25%;
+    max-width:25%;
+    transition:0.4s ease;
+}
+
+/* 平板 */
+@media(max-width:992px){
+    .product-item{
+        flex:0 0 50%;
+        max-width:50%;
+    }
+}
+
+/* 手機 */
+@media(max-width:576px){
+    .product-item{
+        flex:0 0 100%;
+        max-width:100%;
+    }
+}
+
+/* 隱藏動畫（不佔位） */
+.product-item.hide{
+    opacity:0;
+    transform:scale(0.8);
+    pointer-events:none;
+    position:absolute;
+}
+
+/* =========================
+   IMAGE TICKER
+========================= */
+
+.img-ticker{
+    width:100%;
+    overflow:hidden;
+    background:#0f0f0f;
+    padding:20px 0;
+    position:relative;
+}
+
+/* 滑動軌道 */
+.img-track{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+    /* 🔥 重點 */
+    width:fit-content;
+
+    animation:scrollLoop 30s linear infinite;
+}
+
+/* 圖片 */
+.img-track img{
+    width:260px;
+    height:160px;
+    object-fit:cover;
+    border-radius:20px;
+
+    flex-shrink:0;
+
+    transition:0.4s;
+}
+
+.img-track img:hover{
+    transform:scale(1.05);
+}
+
+/* 無縫循環 */
+@keyframes scrollLoop{
+
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(calc(-280px * 5));
+    }
+}
+
+/* =========================
+   COFFEE SLIDER
+========================= */
+
+.coffee-slider{
+    padding:100px 0;
+    background:#0f0f0f;
+    text-align:center;
+}
+
+.slider-title h2{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.slider-title p{
+    color:#c8a27a;
+    margin-bottom:50px;
+}
+
+/* 外框 */
+.slider-wrapper{
+    position:relative;
+    max-width:1100px;
+    margin:auto;
+    overflow:hidden;
+}
+
+/* 滑動軌道 */
+.slider-track{
+    display:flex;
+    gap:20px;
+    transition:0.5s ease;
+}
+
+/* 卡片 */
+.coffee-card{
+    min-width:280px;
+    background:#171717;
+    border-radius:20px;
+    overflow:hidden;
+    padding-bottom:20px;
+}
+
+.coffee-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.coffee-card h4{
+    margin-top:15px;
+}
+
+.coffee-card p{
+    font-size:14px;
+    color:#aaa;
+    padding:0 10px;
+}
+
+/* 按鈕 */
+.slide-btn{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(0,0,0,0.6);
+    border:none;
+    color:white;
+    font-size:30px;
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    cursor:pointer;
+    z-index:10;
+}
+
+.slide-btn.left{ left:10px; }
+.slide-btn.right{ right:10px; }
+
+/* =========================
+   BACK TO TOP BUTTON
+========================= */
+
+.top-btn{
+    position:fixed;
+    right:25px;
+    bottom:25px;
+    width:50px;
+    height:50px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#c8a27a;
+    color:white;
+
+    font-size:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(20px);
+    transition:0.4s;
+
+    z-index:9999;
+}
+
+/* 顯示狀態 */
+.top-btn.show{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0);
+}
+
+.top-btn:hover{
+    background:#a8825f;
+    transform:translateY(-3px);
+}
+
+/* =========================
+   STORE SLIDER FIX (FINAL)
+========================= */
+
+.store-section{
+    padding:120px 0;
+}
+
+/* 外層 */
+.store-slider-wrapper{
+    position:relative;
+    overflow:hidden;
+}
+
+/* =========================
+   🔥 滑動軌道
+========================= */
+.store-track{
+    display:flex;
+    gap:25px;
+    transition:transform 0.6s ease;
+    will-change:transform;
+    cursor:grab;
+    user-select:none;
+}
+
+.store-track:active{
+    cursor:grabbing;
+}
+
+/* =========================
+   📦 每個 item
+========================= */
+.store-item{
+    flex:0 0 calc(33.333% - 17px);
+}
+
+/* =========================
+   🧱 卡片
+========================= */
+.store-card{
+    position:relative;
+    overflow:hidden;
+    border-radius:30px;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.store-card:hover{
+    transform:translateY(-10px);
+}
+
+/* =========================
+   🖼 圖片
+========================= */
+.store-img{
+    height:500px;
+    overflow:hidden;
+}
+
+.store-img img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:0.8s;
+}
+
+.store-card:hover img{
+    transform:scale(1.1);
+}
+
+/* =========================
+   🌑 overlay
+========================= */
+.store-overlay{
+    position:absolute;
+    inset:0;
+
+    background:linear-gradient(
+        to top,
+        rgba(0,0,0,.95),
+        rgba(0,0,0,.2),
+        transparent
+    );
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+    padding:35px;
+}
+
+/* =========================
+   🔼 上方文字
+========================= */
+.store-top{
+    transform:translateY(20px);
+    opacity:0;
+    transition:0.5s;
+}
+
+.store-card:hover .store-top{
+    transform:translateY(0);
+    opacity:1;
+}
+
+.store-top em{
+    color:#c8a27a;
+    font-style:normal;
+    letter-spacing:3px;
+}
+
+.store-top h3{
+    font-size:42px;
+    color:white;
+}
+
+/* =========================
+   🔽 下方資訊
+========================= */
+.store-bottom{
+    transform:translateY(60px);
+    opacity:0;
+    transition:0.6s;
+}
+
+.store-card:hover .store-bottom{
+    transform:translateY(0);
+    opacity:1;
+}
+
+.store-bottom p{
+    color:#ddd;
+    margin-bottom:10px;
+}
+
+/* =========================
+   🔘 按鈕
+========================= */
+.store-btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#c8a27a;
+    color:white;
+    padding:12px 26px;
+    border-radius:50px;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.store-btn:hover{
+    background:white;
+    color:black;
+}
+
+/* =========================
+   ⬅➡ 箭頭
+========================= */
+.store-arrow{
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    z-index:10;
+
+    width:45px;
+    height:45px;
+    border-radius:50%;
+
+    border:none;
+    background:black;
+    color:white;
+    font-size:28px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.store-arrow:hover{
+    background:#c8a27a;
+    color:black;
+}
+
+.store-arrow.left{ left:10px; }
+.store-arrow.right{ right:10px; }
+
+/* =========================
+   📱 RWD
+========================= */
+@media(max-width:992px){
+    .store-item{
+        flex:0 0 calc(50% - 12px);
+    }
+}
+
+@media(max-width:768px){
+    .store-item{
+        flex:0 0 85%;
+    }
+
+    .store-img{
+        height:400px;
+    }
+
+    .store-top h3{
+        font-size:32px;
+    }
+}

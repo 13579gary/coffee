@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>BUNA Coffee</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Navbar -->
+
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">BUNA COFFEE</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+
+        <ul class="navbar-nav ms-auto">
+
+          <li class="nav-item"><a class="nav-link" href="index.html">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">品牌故事</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">菜單</a></li>
+          <li class="nav-item"><a class="nav-link" href="stores.html">門市據點</a></li>
+          <li class="nav-item"><a class="nav-link" href="news.html">最新消息</a></li>
+
+        </ul>
+
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- Hero -->
+
+  <section class="hero">
+
+    <video autoplay muted loop playsinline>
+      <source src="https://cdn.coverr.co/videos/coverr-making-coffee-1560083961826?download=1080p" type="video/mp4">
+    </video>
+
+    <div class="hero-content">
+
+      <h1>PREMIUM COFFEE</h1>
+
+      <p>打造沉浸式精品咖啡體驗</p>
+
+      <a href="menu.html" class="hero-btn">
+        探索菜單
+      </a>
+
+    </div> 
+
+  </section>
+
+  <!-- 當日消息 -->
+  <div class="img-ticker">
+
+  <div class="img-track">
+
+    <!-- 第一組 -->
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf">
+    <img src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff">
+    <img src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb">
+
+    <!-- 第二組（完整複製） -->
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+    <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf">
+    <img src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff">
+    <img src="https://images.unsplash.com/photo-1505250469679-203ad9ced0cb">
+
+  </div>
+
+</div>
+
+  <!--商品-->
+  <section class="coffee-slider">
+
+  <div class="slider-title">
+    <h2>精選咖啡品項</h2>
+    <p>Explore Our Signature Coffee</p>
+  </div>
+
+  <div class="slider-wrapper">
+
+    <button class="slide-btn left" onclick="moveSlide(-1)">
+      ‹
+    </button>
+
+    <div class="slider-track" id="sliderTrack">
+
+      <div class="coffee-card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+        <h4>經典拿鐵</h4>
+        <p>濃縮咖啡與綿密奶泡的完美比例</p>
+      </div>
+
+      <div class="coffee-card">
+        <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+        <h4>美式咖啡</h4>
+        <p>純粹黑咖啡，乾淨俐落的風味</p>
+      </div>
+
+      <div class="coffee-card">
+        <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf">
+        <h4>卡布奇諾</h4>
+        <p>濃郁奶泡與咖啡香氣的平衡</p>
+      </div>
+
+      <div class="coffee-card">
+        <img src="https://images.unsplash.com/photo-1459755486867-b55449bb39ff">
+        <h4>手沖單品</h4>
+        <p>精品豆現沖，展現產地風味</p>
+      </div>
+
+    </div>
+
+    <button class="slide-btn right" onclick="moveSlide(1)">
+      ›
+    </button>
+
+  </div>
+
+</section>
+
+<!--門市據點-->
+
+<section class="store-section">
+
+<div class="container">
+
+<div class="section-title">
+    <h2>門市據點</h2>
+    <p>STORE LOCATION</p>
+</div>
+
+<!-- ================= SLIDER ================= -->
+<div class="store-slider-wrapper">
+
+    <!-- 左右按鈕 -->
+    <button class="store-arrow left" onclick="moveStore(-1)">‹</button>
+    <button class="store-arrow right" onclick="moveStore(1)">›</button>
+
+    <!-- 🔥 slider track -->
+    <div class="store-track" id="storeSlider">
+
+        <!-- ================= ITEM ================= -->
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>ZHONGHE</em>
+                            <h3>中和館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 02-82317231</p>
+                            <p><i class="bi bi-geo-alt"></i> 新北市中和區中安街85號</p>
+                            <p><i class="bi bi-clock"></i> 09:00 - 22:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>ART</em>
+                            <h3>藝文館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 03-3557749</p>
+                            <p><i class="bi bi-geo-alt"></i> 桃園市桃園區中正路1061號</p>
+                            <p><i class="bi bi-clock"></i> 09:00 - 22:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>XINYI</em>
+                            <h3>信義館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 02-27589886</p>
+                            <p><i class="bi bi-geo-alt"></i> 台北市信義區信義路四段415號</p>
+                            <p><i class="bi bi-clock"></i> 09:00 - 00:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>LINKOU</em>
+                            <h3>林口館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 03-3273380</p>
+                            <p><i class="bi bi-geo-alt"></i> 桃園市龜山區復興一路243號</p>
+                            <p><i class="bi bi-clock"></i> 11:00 - 22:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>ZHONGLI</em>
+                            <h3>中壢館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 03-4228828</p>
+                            <p><i class="bi bi-geo-alt"></i> 桃園市中壢區新生路89號</p>
+                            <p><i class="bi bi-clock"></i> 10:00 - 22:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>XINZHUANG</em>
+                            <h3>新莊館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 02-22020503</p>
+                            <p><i class="bi bi-geo-alt"></i> 新北市新莊區中正路363號</p>
+                            <p><i class="bi bi-clock"></i> 09:00 - 22:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>NEIHU</em>
+                            <h3>內湖館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 02-27912727</p>
+                            <p><i class="bi bi-geo-alt"></i> 台北市內湖區民權東路六段137號</p>
+                            <p><i class="bi bi-clock"></i> 08:00 - 22:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>TAICHUNG</em>
+                            <h3>台中館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 04-22556688</p>
+                            <p><i class="bi bi-geo-alt"></i> 台中市西屯區台灣大道三段99號</p>
+                            <p><i class="bi bi-clock"></i> 09:00 - 23:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="store-item">
+            <div class="store-card">
+                <div class="store-img">
+                    <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735">
+                    <div class="store-overlay">
+                        <div class="store-top">
+                            <em>KAOHSIUNG</em>
+                            <h3>高雄館</h3>
+                        </div>
+                        <div class="store-bottom">
+                            <p><i class="bi bi-telephone"></i> 07-5559988</p>
+                            <p><i class="bi bi-geo-alt"></i> 高雄市前鎮區中山二路88號</p>
+                            <p><i class="bi bi-clock"></i> 10:00 - 00:00</p>
+                            <a href="#" class="store-btn">查看門市</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</div>
+
+</section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <div class="container">
+
+      <div class="copy">
+        © 2026 BUNA Coffee
+      </div>
+
+    </div>
+
+  </footer>
+  <button id="topBtn" class="top-btn">
+  <i class="bi bi-arrow-up"></i>
+</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
